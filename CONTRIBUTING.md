@@ -6,6 +6,12 @@ A small reproducible example is often the most useful contribution. A label the 
 
 Choose the [lyric checker](https://github.com/ai-song-generator/lyric-structure-tools/issues/new/choose) or the [prompt catalog](https://github.com/ai-song-generator/ai-music-prompt-templates/issues/new/choose). Include the version, input, expected result and actual result. Use a few original, invented lines. Remove account details, file paths and private lyrics. For security concerns, [report privately](https://github.com/ai-song-generator/.github/blob/main/SECURITY.md).
 
+## Pick a task
+
+Start with a [lyric task](https://github.com/ai-song-generator/lyric-structure-tools/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) or a [catalog task](https://github.com/ai-song-generator/ai-music-prompt-templates/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22). Check the latest comments before starting. A short note on how you plan to test an idea helps others avoid duplicate work.
+
+[@songbounce](https://github.com/songbounce) reviews issues and pull requests. A maintainer may request a smaller example, ask for a regression test or explain why a proposal would change existing behavior. Release notes describe changes that reach users. Account and payment questions go to [private support](https://songbounce.com/contact).
+
 ## Send a change
 
 1. Fork the project and create a branch from its latest `main`. Use your own Git identity. Keep changes focused on one problem.
