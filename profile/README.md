@@ -4,11 +4,11 @@ Start with a lyric draft or a sound you have in mind. You can use both projects 
 
 ### I have lyrics
 
-[**Check the structure of a song**](https://github.com/ai-song-generator/lyric-structure-tools) with a small Python command. Spot empty sections, distinguish a pre-chorus from a chorus and compare rough English syllable counts. Your text stays on your computer.
+[**Check the structure of a song**](https://github.com/ai-song-generator/lyric-structure-tools) with a small Python command. Spot broken labels, compare verse lengths and see which lines change when the chorus returns. Your text stays on your computer.
 
 ### I have a sound in mind
 
-[**Compare eight music prompts**](https://github.com/ai-song-generator/ai-music-prompt-templates) from acoustic folk to instrumental lo-fi. Pick a tempo, change the instruments and listen for how the arrangement builds. Copy the JSON into your own tool or open a public example as an editable draft in [Songbounce](https://songbounce.com/?utm_source=github&utm_medium=referral&utm_campaign=open_tools&utm_content=org_profile).
+[**Search the music prompts**](https://github.com/ai-song-generator/ai-music-prompt-templates) by tempo, mood, instrument or use case. Try a folk duet, a puzzle game loop or a jazz intro with room for speech. Copy the JSON into your own tool or open a public example as an editable draft in [Songbounce](https://songbounce.com/?utm_source=github&utm_medium=referral&utm_campaign=open_tools&utm_content=org_profile).
 
 ### Help improve the tools
 
